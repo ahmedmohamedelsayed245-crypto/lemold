@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lemo’s Christmas</title>
+<meta name="claude:search" content="An interactive Christmas love story from Ahmed to Lemo. Open the gift, collect three stars through a snowy forest, a memory book and puzzles, then unwrap a letter.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Great+Vibes&family=Amiri&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky"></canvas>
+<nav>
+  <button id="mapBtn" hidden>🗺️ Map</button>
+  <span id="count" hidden></span>
+  
+  <button id="music" aria-pressed="false">🎵 Off</button>
+  <button id="sfx" aria-pressed="true">🔔 On</button>
+</nav>
+
+<!-- Chapter 1: the beginning -->
+<section id="intro" class="screen on"><div class="wrap">
+  <button id="moon" aria-label="The moon"></button>
+  <div id="loader"><p>Initializing Christmas Magic…</p><div class="bar"><i></i></div><p id="pct">0%</p></div>
+  <div id="reveal" hidden>
+    <p class="line">Every Christmas has a story…</p>
+    <h1 class="line">This one belongs to Lamar… my Lemo ❤️</h1>
+    <p class="line">Created with love by Ahmed</p>
+    <div class="line"><button class="gold" id="openBtn">🎁 Open My Christmas Gift</button>
+    <button class="link" id="resume" hidden>Continue my adventure</button></div>
+  </div>
+</div></section>
+
+<!-- All chapters are drawn here by script.js -->
+<section id="stage" class="screen"><div class="wrap" id="view"></div></section>
+
+<!-- Chapter 2: door transition -->
+<div id="door" aria-hidden="true"><div class="frame"><i></i><i></i></div></div>
+<div id="flash"></div>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
